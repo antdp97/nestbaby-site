@@ -43,6 +43,14 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "NestBaby có dùng được trên Android và iPhone không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Bạn có thể tải NestBaby miễn phí trên Google Play nếu dùng Android hoặc trên App Store nếu dùng iPhone. Bản 2.0.1 đã có trên iPhone."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Làm sao để tạo hồ sơ cho bé?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -179,15 +187,15 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="../assets/landing/stroller.webp" data-xmas="../assets/landing/stroller-xmas.webp" width="34" height="34" alt="">NestBaby</a>
+    <span class="language" role="group" aria-label="Ngôn ngữ">
+      <a href="../support.html" hreflang="en" lang="en" aria-label="EN · English">EN</a>
+      <a href="./support.html" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt" aria-current="true">VI</a>
+    </span>
     <nav aria-label="Điều hướng chính">
       <a href="./#features">Tính năng</a>
-      <a href="support.html" aria-current="page">Trợ giúp</a>
+      <a href="support.html" aria-current="page">Hỗ trợ</a>
       <a href="privacy.html">Quyền riêng tư</a>
-      <span class="language" role="group" aria-label="Ngôn ngữ">
-        <a href="../support.html" hreflang="en" lang="en" aria-label="EN · English">EN</a>
-        <a href="./support.html" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt" aria-current="true">VI</a>
-      </span>
-      <a class="button" href="./#get">Tải ứng dụng</a>
+      <a class="button" href="#get">Tải ứng dụng</a>
     </nav>
   </div>
 </header>
@@ -202,6 +210,10 @@
   <section class="faq" aria-labelledby="faq-heading">
     <h2 id="faq-heading">Câu hỏi thường gặp</h2>
     <h3>Bắt đầu</h3>
+    <details>
+      <summary>NestBaby có dùng được trên Android và iPhone không?</summary>
+      <p>Có. Bạn có thể tải NestBaby miễn phí trên Google Play nếu dùng Android hoặc trên App Store nếu dùng iPhone. Bản 2.0.1 đã có trên iPhone.</p>
+    </details>
     <details>
       <summary>Làm sao để tạo hồ sơ cho bé?</summary>
       <p>Đăng nhập rồi chọn Thiết lập cho bé. Bạn sẽ điền thông tin hồ sơ, gồm ngày sinh và ngày dự sinh. Bố mẹ có thể thêm hồ sơ từ Tài khoản → Thêm bé nữa.</p>
@@ -279,15 +291,31 @@
     </details>
   </section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer" id="get">
   <div class="wrap">
-    <nav aria-label="Chính sách và trợ giúp">
-      <a href="privacy.html">Chính sách quyền riêng tư</a>
-      <a href="support.html" aria-current="page">Trợ giúp</a>
+    <div class="download">
+      <img loading="lazy" src="../assets/landing/stroller.webp" data-xmas="../assets/landing/stroller-xmas.webp" width="64" height="64" alt="">
+      <h2>Tải NestBaby</h2>
+      <p>Miễn phí trên iPhone và Android</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6807465910"><img loading="lazy" src="../assets/landing/badges/app-store-vi.svg" width="144" height="48" alt="Tải trên App Store"></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby"><img loading="lazy" src="../assets/landing/badges/google-play-vi.webp" width="161" height="48" alt="Tải trên Google Play"></a>
+      </div>
+    </div>
+    <nav aria-label="Chính sách và hỗ trợ">
+      <a href="support.html" aria-current="page">Hỗ trợ</a>
+      <a href="support.html#faq-heading">Câu hỏi thường gặp</a>
+      <a href="privacy.html">Quyền riêng tư</a>
       <a href="delete-account.html">Xóa tài khoản</a>
     </nav>
-    <p>Liên hệ <a href="mailto:nestbaby.app@gmail.com">nestbaby.app@gmail.com</a></p>
-    <p class="copyright">© 2026 NestParents</p>
+    <div class="footer-contact">
+      <span class="language" role="group" aria-label="Ngôn ngữ">
+        <a href="../support.html" hreflang="en" lang="en" aria-label="EN · English">EN</a>
+        <a href="./support.html" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt" aria-current="true">VI</a>
+      </span>
+      <a href="mailto:nestbaby.app@gmail.com">nestbaby.app@gmail.com</a>
+      <p class="copyright">© 2026 NestParents</p>
+    </div>
   </div>
 </footer>
 </body>

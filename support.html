@@ -43,6 +43,14 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Can I use NestBaby on Android and iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Download NestBaby for free from Google Play on Android or the App Store on iPhone. Version 2.0.1 is available on iPhone."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "How do I set up a baby?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -179,15 +187,15 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="./assets/landing/stroller.webp" data-xmas="./assets/landing/stroller-xmas.webp" width="34" height="34" alt="">NestBaby</a>
+    <span class="language" role="group" aria-label="Language">
+      <a href="./support.html" hreflang="en" lang="en" aria-label="EN · English" aria-current="true">EN</a>
+      <a href="vi/support.html" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt">VI</a>
+    </span>
     <nav aria-label="Main navigation">
       <a href="./#features">Features</a>
-      <a href="support.html" aria-current="page">Support &amp; FAQ</a>
+      <a href="support.html" aria-current="page">Support</a>
       <a href="privacy.html">Privacy</a>
-      <span class="language" role="group" aria-label="Language">
-        <a href="./support.html" hreflang="en" lang="en" aria-label="EN · English" aria-current="true">EN</a>
-        <a href="vi/support.html" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt">VI</a>
-      </span>
-      <a class="button" href="./#get">Get the app</a>
+      <a class="button" href="#get">Get the app</a>
     </nav>
   </div>
 </header>
@@ -202,6 +210,10 @@
   <section class="faq" aria-labelledby="faq-heading">
     <h2 id="faq-heading">Frequently asked questions</h2>
     <h3>Getting started</h3>
+    <details>
+      <summary>Can I use NestBaby on Android and iPhone?</summary>
+      <p>Yes. Download NestBaby for free from Google Play on Android or the App Store on iPhone. Version 2.0.1 is available on iPhone.</p>
+    </details>
     <details>
       <summary>How do I set up a baby?</summary>
       <p>Sign in and choose Set up baby. The setup asks for a baby profile, including the birth date and due date. Parents can add another baby from Account → Add another baby.</p>
@@ -279,15 +291,31 @@
     </details>
   </section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer" id="get">
   <div class="wrap">
+    <div class="download">
+      <img loading="lazy" src="./assets/landing/stroller.webp" data-xmas="./assets/landing/stroller-xmas.webp" width="64" height="64" alt="">
+      <h2>Get NestBaby</h2>
+      <p>Free on iPhone and Android</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6807465910"><img loading="lazy" src="./assets/landing/badges/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby"><img loading="lazy" src="./assets/landing/badges/google-play-en.webp" width="161" height="48" alt="Get it on Google Play"></a>
+      </div>
+    </div>
     <nav aria-label="Policies and support">
-      <a href="privacy.html">Privacy policy</a>
       <a href="support.html" aria-current="page">Support</a>
-      <a href="delete-account.html">Delete your account</a>
+      <a href="support.html#faq-heading">Help &amp; FAQ</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="delete-account.html">Delete account</a>
     </nav>
-    <p>Contact <a href="mailto:nestbaby.app@gmail.com">nestbaby.app@gmail.com</a></p>
-    <p class="copyright">© 2026 NestParents</p>
+    <div class="footer-contact">
+      <span class="language" role="group" aria-label="Language">
+        <a href="./support.html" hreflang="en" lang="en" aria-label="EN · English" aria-current="true">EN</a>
+        <a href="vi/support.html" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt">VI</a>
+      </span>
+      <a href="mailto:nestbaby.app@gmail.com">nestbaby.app@gmail.com</a>
+      <p class="copyright">© 2026 NestParents</p>
+    </div>
   </div>
 </footer>
 </body>

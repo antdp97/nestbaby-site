@@ -29,6 +29,48 @@
 
   <meta name="theme-color" content="#fbf7f2">
   <meta name="apple-itunes-app" content="app-id=6807465910">
+  <meta name="google-play-app" content="app-id=io.github.antdp97.nestbaby">
+  <meta property="al:android:url" content="https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby">
+  <meta property="al:android:package" content="io.github.antdp97.nestbaby">
+  <meta property="al:android:app_name" content="NestBaby">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NestBaby",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": [
+    "iOS",
+    "Android"
+  ],
+  "inLanguage": [
+    "en",
+    "vi"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "NestParents"
+  },
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6807465910",
+    "https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "url": "https://apps.apple.com/app/id6807465910"
+    },
+    {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "url": "https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby"
+    }
+  ]
+}
+  </script>
   <link rel="icon" type="image/webp" sizes="32x32" href="./assets/landing/favicon-32.webp">
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/landing/touch-icon-180.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,15 +85,15 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="./assets/landing/stroller.webp" data-xmas="./assets/landing/stroller-xmas.webp" width="34" height="34" alt="">NestBaby</a>
+    <span class="language" role="group" aria-label="Language">
+      <a href="./" hreflang="en" lang="en" aria-label="EN · English" aria-current="true">EN</a>
+      <a href="vi/" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt">VI</a>
+    </span>
     <nav aria-label="Main navigation">
       <a href="./#features">Features</a>
-      <a href="support.html">Support &amp; FAQ</a>
+      <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <span class="language" role="group" aria-label="Language">
-        <a href="./" hreflang="en" lang="en" aria-label="EN · English" aria-current="true">EN</a>
-        <a href="vi/" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt">VI</a>
-      </span>
-      <a class="button" href="./#get">Get the app</a>
+      <a class="button" href="#get">Get the app</a>
     </nav>
   </div>
 </header>
@@ -59,24 +101,18 @@
   <section class="hero">
     <div class="wrap split">
       <div>
-        <p class="eyebrow">The family baby log</p>
-        <h1>Parenting is hard. <span>Tracking shouldn’t be.</span></h1>
-        <p class="lede">Log feeds, sleep and diapers. Follow growth and vaccine visits. Everyone who looks after your baby can share the same record, each on their own phone.</p>
+        <h1>A baby log for <span>the whole family</span></h1>
+        <p class="lede">When did your baby last eat? How long was that nap? Log feeds, sleep and diapers so everyone caring for your baby can check the same log.</p>
         <div class="stores">
-      <a class="store" href="https://apps.apple.com/app/id6807465910"><img src="./assets/landing/badges/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
-      <span class="store-soon"><small>Coming soon to</small><b>Google Play</b></span>
-    </div>
+          <a class="store" href="https://apps.apple.com/app/id6807465910"><img src="./assets/landing/badges/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby"><img src="./assets/landing/badges/google-play-en.webp" width="161" height="48" alt="Get it on Google Play"></a>
+        </div>
         <ul class="facts" role="list"><li>Free</li><li>Works offline</li><li><span lang="en">English</span> · <span lang="vi">Tiếng Việt</span></li></ul>
       </div>
       <div class="hero-visual">
-        <figure>
-          <img class="screen" src="./assets/landing/home.webp" data-xmas="./assets/landing/home-xmas.webp" width="540" height="818" alt="Home shows today’s feeds, sleep and diaper changes with a running nap timer." fetchpriority="high">
-          <figcaption>Today at a glance</figcaption>
-        </figure>
-        <figure>
-          <img class="screen" src="./assets/landing/pumping.webp" width="570" height="967" alt="Pump logging with two illustrated bottles and a live total." loading="lazy" decoding="async">
-          <figcaption>Log a pump</figcaption>
-        </figure>
+        <img class="screen" src="./assets/landing/home.webp" data-xmas="./assets/landing/home-xmas.webp" width="540" height="818" alt="Home shows today’s feeds, sleep and diaper changes with a running nap timer." fetchpriority="high">
+        <img class="sleep-art" src="./assets/landing/art-sleep.webp" width="96" height="96" alt="">
+        <img class="feed-art" src="./assets/landing/art-feed.webp" width="96" height="96" alt="">
       </div>
     </div>
   </section>
@@ -84,12 +120,25 @@
     <div class="wrap">
       <div class="section-intro">
         <h2>Feeds, sleep and diapers at a glance</h2>
-        <p class="lede">See today on Home and find past entries in the Log. Layered-paper illustrations help you spot common care activities.</p>
+        <p class="lede">Check today’s totals on Home. Open the Log to look back at previous days.</p>
       </div>
       <div class="tiles">
         <article class="tile"><img src="./assets/landing/art-feed.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><h3>Feed</h3><p>Log nursing, bottles, solids and pumping.</p></article>
         <article class="tile"><img src="./assets/landing/art-sleep.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><h3>Sleep</h3><p>Run a timer or record a nap that already happened.</p></article>
         <article class="tile"><img src="./assets/landing/art-diaper.webp" width="96" height="96" alt="" loading="lazy" decoding="async"><h3>Diaper</h3><p>Keep a record of wet and dirty diapers.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="family">
+    <div class="wrap split">
+      <div>
+        <h2>One record, shared with your family</h2>
+        <p class="lede">Invite the people who care for your baby. The app saves care entries on your phone first and syncs them when you’re back online.</p>
+      </div>
+      <div>
+        <h3>No ads, no analytics, no tracking</h3>
+        <p>NestBaby keeps a family record and lets you choose when and where to share exports.</p>
+        <p><a href="privacy.html">Read the privacy policy</a></p>
       </div>
     </div>
   </section>
@@ -101,8 +150,8 @@
         <p class="lede">A dim bedtime screen starts the night. Then see how long your baby has been asleep, log a feed, diaper or waking in one tap, and check tonight’s entries.</p>
       </div>
       <div class="screen-pair">
-        <figure><img class="screen" src="./assets/landing/night-rest.webp" width="440" height="956" alt="Bedtime screen with buttons to start the night or keep the day screen." loading="lazy" decoding="async"><figcaption>Bedtime</figcaption></figure>
-        <figure><img class="screen" src="./assets/landing/night-actions.webp" width="440" height="956" alt="Night mode showing the sleep duration, Feed, Diaper and Baby woke buttons, and tonight’s log." loading="lazy" decoding="async"><figcaption>Tonight</figcaption></figure>
+        <figure><img class="screen" src="./assets/landing/night-rest.webp" width="440" height="956" alt="Bedtime screen with buttons to start the night or keep the day screen." loading="lazy" decoding="async"></figure>
+        <figure><img class="screen" src="./assets/landing/night-actions.webp" width="440" height="956" alt="Night mode showing the sleep duration, Feed, Diaper and Baby woke buttons, and tonight’s log." loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>
@@ -114,8 +163,8 @@
         <p class="lede">Set an exact amount for each side and see the total as you go. Mom’s milk brings together pumping history, supply charts and the bags you have stored.</p>
       </div>
       <div class="screen-pair">
-        <figure><img class="screen" src="./assets/landing/pumping.webp" width="570" height="967" alt="Pump form with amount fields for the left and right sides." loading="lazy" decoding="async"><figcaption>Pumping</figcaption></figure>
-        <figure><img class="screen" src="./assets/landing/milk-hub.webp" width="500" height="1082" alt="Mom’s milk screen with supply totals and a chart of daily pumping amounts." loading="lazy" decoding="async"><figcaption>Supply and stash</figcaption></figure>
+        <figure><img class="screen" src="./assets/landing/pumping.webp" width="570" height="967" alt="Pump form with amount fields for the left and right sides." loading="lazy" decoding="async"></figure>
+        <figure><img class="screen" src="./assets/landing/milk-hub.webp" width="500" height="1082" alt="Mom’s milk screen with supply totals and a chart of daily pumping amounts." loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>
@@ -126,7 +175,7 @@
         <p class="lede">Keep measurements and vaccine visits in the same record. Export a CSV or a printable PDF when you want to share it.</p>
       </div>
       <div class="feature-grid">
-        <article class="feature-card card lavender">
+        <article class="feature-card card sky">
           <div>
             <h3>Growth and what’s ahead</h3>
             <p>See weight, length and head circumference on WHO curves. Mark motor milestones and explore illustrated Growth Ahead cards.</p>
@@ -146,24 +195,11 @@
       <p class="medical">Not medical advice. Growth, health and development information is for reference only.</p>
     </div>
   </section>
-  <section class="family">
-    <div class="wrap split">
-      <div>
-        <h2>One record, shared with your family</h2>
-        <p class="lede">Invite the people who care for your baby. The app saves care entries on your phone first and syncs them when you’re back online.</p>
-      </div>
-      <div>
-        <h3>No ads, no analytics, no tracking</h3>
-        <p>NestBaby keeps a family record and lets you choose when and where to share exports.</p>
-        <p><a href="privacy.html">Read the privacy policy</a></p>
-      </div>
-    </div>
-  </section>
   <section>
     <div class="wrap">
       <h2 class="section-intro">Make NestBaby work for you</h2>
       <div class="feature-grid extras">
-        <article class="card lavender">
+        <article class="card sky">
           <h3>iPhone Lock Screen</h3>
           <p>Glance at a running sleep or nursing timer with Live Activities. Add a status widget or open the app to log a bottle from the Lock Screen.</p>
         </article>
@@ -184,27 +220,32 @@
       </div>
     </div>
   </section>
-  <section class="get-app" id="get">
-    <div class="wrap">
-      <img src="./assets/landing/stroller.webp" data-xmas="./assets/landing/stroller-xmas.webp" width="80" height="80" alt="" loading="lazy" decoding="async">
-      <h2>Get NestBaby</h2>
-      <p class="lede">Free on iPhone. In English and Vietnamese.</p>
-      <div class="stores">
-      <a class="store" href="https://apps.apple.com/app/id6807465910"><img src="./assets/landing/badges/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
-      <span class="store-soon"><small>Coming soon to</small><b>Google Play</b></span>
-    </div>
-    </div>
-  </section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer" id="get">
   <div class="wrap">
+    <div class="download">
+      <img loading="lazy" src="./assets/landing/stroller.webp" data-xmas="./assets/landing/stroller-xmas.webp" width="64" height="64" alt="">
+      <h2>Get NestBaby</h2>
+      <p>Free on iPhone and Android</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6807465910"><img loading="lazy" src="./assets/landing/badges/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=io.github.antdp97.nestbaby"><img loading="lazy" src="./assets/landing/badges/google-play-en.webp" width="161" height="48" alt="Get it on Google Play"></a>
+      </div>
+    </div>
     <nav aria-label="Policies and support">
-      <a href="privacy.html">Privacy policy</a>
       <a href="support.html">Support</a>
-      <a href="delete-account.html">Delete your account</a>
+      <a href="support.html#faq-heading">Help &amp; FAQ</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="delete-account.html">Delete account</a>
     </nav>
-    <p>Contact <a href="mailto:nestbaby.app@gmail.com">nestbaby.app@gmail.com</a></p>
-    <p class="copyright">© 2026 NestParents</p>
+    <div class="footer-contact">
+      <span class="language" role="group" aria-label="Language">
+        <a href="./" hreflang="en" lang="en" aria-label="EN · English" aria-current="true">EN</a>
+        <a href="vi/" hreflang="vi" lang="vi" aria-label="VI · Tiếng Việt">VI</a>
+      </span>
+      <a href="mailto:nestbaby.app@gmail.com">nestbaby.app@gmail.com</a>
+      <p class="copyright">© 2026 NestParents</p>
+    </div>
   </div>
 </footer>
 </body>
